@@ -31,3 +31,6 @@ flowchart TD
 
 ## English
 An AI-assisted marketing workflow combining brief analysis, multi-approach copy generation, iterative evaluation, semantic Telegram-channel retrieval using HyDE/embeddings and LLM reranking. The showcase describes the architecture and implemented functionality without exposing private data or source code.
+
+## Demonstration / Демонстрация
+[Example brief, creatives and evaluation (synthetic)](DEMO.md)
